@@ -1,8 +1,54 @@
-
-
 # Centered-Z Mod: Rev.3
-- Ideal for Direct Drive Setup 
 - Beautifully Minimalistic Design Approach
+- Moves Z Lead directly to the X Gantry
+- Designed for Direct Drive
+- Centered X Axis w/ Linear Rail
+- Centered Y Axis w/ Linear Rail
+
+- This is the final revision of the Centered-Z mod. 
+- The first version was the proof of concept and mod that anyone could do with their existing printer parts and a couple of printed brackets.
+- The second version further tested the design concept by moving the Non-captive stepper. This allowed real print time (nearly 24-7 for 3 months) while designing the new gantry systems. 
+
+### Parts and Resources / Links
+
+##### Main Components:
+#### ALL 3D FILES AVAILABLE NOW
+
+#### Non-Printed Parts
+1. Nema 17 Non-Captive Stepper Motor (Also called Linear Stepper) | AliExpress ~$12
+2. 2x Oldham Couplers Round for Z Lead Screw | Amazon 2 Pack ~$18
+3. POM Z Lead Nut | Amazon ~$6
+4. Z Lead Screw | Can use existing as long as it's not attached to Stepper | Recommended TR8x4 | Same length as existing should work, else measure bottom of X Gantry at lowest height to top center of Printer frame and round up to nearest available size if more then 10mm over a shorter length.
+5. Clamping collar with 10mm Bore, roughly 24mm OD (Smaller the better for aesthetics) | Used to clamp POM nut to Z Lead | Amazon ~$6
+6. Hardware | Purchase a Multi-pack of M3-M6 Screws, Washers, Nuts if you don't already own a couple | Amazon ~$20
+7. M4, M5 & M6 Roll-in style T-Nuts for Aluminum Extrusion | Amazon bag of 50 M5 $12 | Amazon Bag of 25 M4 ~$7 | Amazon Bag of 25 M6 ~$7
+
+
+
+#### Printed Parts
+1. 
+
+#### Suggested Parts:
+- 4mm Lead screw (not required but recommended)
+
+#### 3D File Design Iterations:
+3D Parts marked "Rev.X" are for iteration tracking (not in reference to a specific mod). "Final" indicates no further improvements planned.
+These are designed to fit on 2020/2040 Aluminum and should clear most roller and belt setups on the X gantry.
+
+#### 3D Files Availability:
+- [Tinkercad (Login Required)](https://www.tinkercad.com/users/0RxhGZwzXXM-david-m-orlo)
+- [Thingiverse Designs](https://www.thingiverse.com/a_makers_life/designs)
+
+### Visual Resources
+Get a closer look at the Rev.2 modifications with this picture gallery:
+- [Centered-Z Mod Revision 2 Picture Gallery](https://www.reddit.com/user/Azyn_One/comments/197m5ni/picture_gallery_centeredz_mod_revision_2_for/)
+- [Short Video Clip](https://www.youtube.com/watch?v=QR7mz33CQAs)
+
+
+
+
+
+
 
 This is the version that was envisioned originally by its creator David Orlo
 Absolute centered design, this time taking things a step further and centering the X stepper and Y Stepper motors in addition to the Z stepper.
