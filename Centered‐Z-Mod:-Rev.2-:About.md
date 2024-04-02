@@ -39,7 +39,6 @@ These are designed to fit on 2020/2040 Aluminum and should clear most roller and
 #### 3D Files Availability:
 - [Tinkercad (Login Required)](https://www.tinkercad.com/users/0RxhGZwzXXM-david-m-orlo)
 - [Thingiverse Designs](https://www.thingiverse.com/a_makers_life/designs)
-- [Printables Profile](https://www.printables.com/@DavidmOrlo_1689053)
 
 ### Visual Resources
 Get a closer look at the Rev.2 modifications with this picture gallery:
